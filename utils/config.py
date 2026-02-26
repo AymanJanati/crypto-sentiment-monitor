@@ -13,7 +13,8 @@ load_dotenv()
 # ============================================
 
 # Keywords to search for
-SCRAPE_KEYWORDS = ['bitcoin', 'ethereum', 'crypto', 'btc', 'eth', 'cryptocurrency']
+SCRAPE_KEYWORDS = ['bitcoin', 'ethereum',
+                   'crypto', 'btc', 'eth', 'cryptocurrency']
 
 # How many posts to scrape per source per run
 SCRAPE_LIMIT = 50
@@ -55,7 +56,7 @@ CRYPTO_LIST = [
     'ADA', 'Cardano',
     'DOGE', 'Dogecoin',
     'TRX', 'Tron',
-    
+
     # Other popular cryptos
     'AVAX', 'Avalanche',
     'DOT', 'Polkadot',
